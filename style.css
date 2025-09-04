@@ -1,0 +1,52 @@
+/* Fundo animado com GIF estilo hacker */
+body {
+  margin: 0;
+    padding: 0;
+      font-family: 'Courier New', monospace;
+        background: url('assets/hacker-background.gif') no-repeat center center fixed;
+          background-size: cover;
+            color: #00ffcc;
+              height: 100vh;
+              }
+
+              /* Overlay escura para contraste */
+              .overlay {
+                background-color: rgba(0, 0, 0, 0.8);
+                  height: 100%;
+                    width: 100%;
+                      display: flex;
+                        justify-content: center;
+                          align-items: center;
+                            padding: 20px;
+                            }
+
+                            /* Caixa principal */
+                            .container {
+                              background-color: rgba(0, 0, 0, 0.75);
+                                padding: 30px;
+                                  border-radius: 10px;
+                                    width: 100%;
+                                      max-width: 600px;
+                                        box-shadow: 0 0 20px #00ffcc;
+                                        }
+
+                                        h1 {
+                                          text-align: center;
+                                            margin-bottom: 20px;
+                                              color: #00ffcc;
+                                                font-size: 24px;
+                                                }
+
+                                                /* Campo de pesquisa e botão */
+                                                .search-box {
+                                                  display: flex;
+                                                    flex-direction: row;
+                                                      gap: 10px;
+                                                      }
+
+                                                      .search-box input {
+                                                        flex: 1;
+                                                          padding: 12px;
+                                                            font-size: 16px;
+                                                              border: none;
+                                                                border-radius:
